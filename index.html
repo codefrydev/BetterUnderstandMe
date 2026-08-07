@@ -9,20 +9,20 @@
     <meta name="author" content="codefrydev">
     <meta name="keywords" content="BetterUnderstand, workflow client, open source, cross-platform, utility, productivity">
     <meta name="theme-color" content="#09090b">
-    <link rel="canonical" href="https://codefrydev.in/BetterUnderstandMe/">
+    <link rel="canonical" href="https://codefrydev.in/BetterUnderstandClients/">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://codefrydev.in/BetterUnderstandMe/">
+    <meta property="og:url" content="https://codefrydev.in/BetterUnderstandClients/">
     <meta property="og:title" content="BetterUnderstand Client">
-    <meta property="og:description" content="A streamlined, lightweight cross-platform client designed to optimize your workflow. Open-source and built for performance.">
+    <meta property="og:description" content="A small always-on-top desktop overlay giving you an AI chat, live speech-to-text, and a notes/todo list.">
     <meta property="og:site_name" content="BetterUnderstand">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://codefrydev.in/BetterUnderstandMe/">
+    <meta property="twitter:url" content="https://codefrydev.in/BetterUnderstandClients/">
     <meta property="twitter:title" content="BetterUnderstand Client">
-    <meta property="twitter:description" content="A streamlined, lightweight cross-platform client designed to optimize your workflow. Open-source and built for performance.">
+    <meta property="twitter:description" content="A small always-on-top desktop overlay giving you an AI chat, live speech-to-text, and a notes/todo list.">
 
     <script type="application/ld+json">
     {
@@ -37,13 +37,13 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "url": "https://codefrydev.in/BetterUnderstandMe/",
+      "url": "https://codefrydev.in/BetterUnderstandClients/",
       "author": {
         "@type": "Person",
         "name": "codefrydev",
         "url": "https://github.com/codefrydev"
       },
-      "description": "A streamlined, lightweight client designed to optimize your workflow. Open-source, fast, and built strictly for performance without the visual clutter.",
+      "description": "A small always-on-top desktop overlay giving you an AI chat, live speech-to-text, and a notes/todo list.",
       "isAccessibleForFree": true,
       "featureList": [
         "Cross Platform",
@@ -158,7 +158,7 @@
                 </h1>
                 
                 <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-zinc-400 mb-10">
-                    A streamlined, lightweight client designed to optimize your workflow. Open-source, fast, and built strictly for performance without the visual clutter.
+                    A small always-on-top desktop overlay. It sits on top of whatever you're doing and gives you an AI chat, live speech-to-text, and a notes list without switching windows.
                 </p>
                 
                 <div class="flex flex-col sm:flex-row justify-center items-center gap-4 fade-in delay-100">
@@ -210,63 +210,91 @@
         <section id="features" class="py-24 bg-zinc-950 relative border-t border-zinc-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-16">
-                    <h2 class="text-3xl font-bold text-zinc-100 tracking-tight">Core Functionalities</h2>
-                    <p class="mt-4 text-zinc-400 max-w-2xl mx-auto">Everything you need, nothing you don't. Designed with a purely monotonic philosophy for maximum focus.</p>
+                    <h2 class="text-3xl font-bold text-zinc-100 tracking-tight">Everything you need in one overlay</h2>
+                    <p class="mt-4 text-zinc-400 max-w-2xl mx-auto">From live transcriptions during client calls to snapping screenshots for AI explanations, it's all one hotkey away.</p>
                 </div>
                 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
                     <!-- Feature 1 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="zap" class="text-zinc-300"></i>
+                            <i data-lucide="bot" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Blazing Fast</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Built with performance in mind. The client launches instantly and uses minimal system resources.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">AI Chat Integration</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">Interact with Groq, Gemini, Ollama, or any OpenAI-compatible endpoint directly from a floating window.</p>
                     </div>
 
                     <!-- Feature 2 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="monitor-smartphone" class="text-zinc-300"></i>
+                            <i data-lucide="mic" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Cross Platform</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Native support for Windows, macOS, and Linux. Consistent experience regardless of your OS.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Audio & Transcription</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">Live microphone and system-loopback audio, transcribed on-device with Whisper and streamed as you speak or listen.</p>
                     </div>
 
                     <!-- Feature 3 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="eye-off" class="text-zinc-300"></i>
+                            <i data-lucide="camera" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Monotonic Design</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Distraction-free interface utilizing a strict grayscale palette to reduce visual fatigue.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Context-Aware Capture</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">Send an empty message to capture and attach a full screenshot of your screen for vision-based AI answers.</p>
                     </div>
 
                     <!-- Feature 4 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="lock" class="text-zinc-300"></i>
+                            <i data-lucide="list-todo" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Privacy First</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">No tracking, no telemetry. Your data stays on your machine where it belongs.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Notes & Chat History</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">Reorderable free-text and todo notes, plus full searchable chat history, all persisted locally and exportable to Markdown.</p>
                     </div>
 
                     <!-- Feature 5 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="github" class="text-zinc-300"></i>
+                            <i data-lucide="command" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Open Source</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Fully transparent codebase. Contribute, fork, or audit the code directly on GitHub.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Global Hotkeys & Overlay</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">Show/hide, click-through, and adjust opacity/font-size from anywhere, without bringing the window to focus first.</p>
                     </div>
 
                     <!-- Feature 6 -->
                     <div class="p-6 rounded-2xl border border-zinc-800 bg-zinc-900/30 hover:bg-zinc-900/80 transition-colors">
                         <div class="w-12 h-12 rounded-lg bg-zinc-800 flex items-center justify-center mb-6">
-                            <i data-lucide="refresh-cw" class="text-zinc-300"></i>
+                            <i data-lucide="shield" class="text-zinc-300"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Seamless Updates</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">Stay up to date with direct integration to GitHub releases for the latest stable versions.</p>
+                        <h3 class="text-lg font-semibold text-zinc-100 mb-2">Screen-Safe Mode</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">The overlay itself is excluded from screen shares and recordings, so it won't show up if you're presenting.</p>
+                    </div>
+                </div>
+
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-zinc-100 tracking-tight">What can you use it for?</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <div class="bg-zinc-900/50 p-8 rounded-2xl border border-zinc-800">
+                        <h4 class="text-xl font-bold text-zinc-100 mb-4 flex items-center gap-3">
+                            <i data-lucide="video" class="text-zinc-400"></i> Lectures & Videos
+                        </h4>
+                        <ul class="space-y-3 text-zinc-400 text-sm">
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Turn on the mic/system-audio toggle to transcribe what's playing straight into your notes.</li>
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Stuck on a concept? Send an empty message to capture your screen and ask the AI to explain it.</li>
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Jot down key points while the video keeps playing.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-zinc-900/50 p-8 rounded-2xl border border-zinc-800">
+                        <h4 class="text-xl font-bold text-zinc-100 mb-4 flex items-center gap-3">
+                            <i data-lucide="users" class="text-zinc-400"></i> Client Meetings
+                        </h4>
+                        <ul class="space-y-3 text-zinc-400 text-sm">
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Transcribe what the other person is saying in real time, keep eye contact instead of typing.</li>
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Ask the AI follow-up questions about the conversation as it happens.</li>
+                            <li class="flex gap-2 items-start"><i data-lucide="check" class="h-4 w-4 mt-0.5 text-emerald-500 shrink-0"></i> Screen-safe mode ensures the overlay never shows up in your screen share.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
